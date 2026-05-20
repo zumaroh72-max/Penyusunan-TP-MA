@@ -1,0 +1,8 @@
+{
+  "name": "GuruAI - Generator TP & MA",
+  "description": "Aplikasi bantu guru untuk membuat Tujuan Pembelajaran (TP) dan Modul Ajar (MA) dari Capaian Pembelajaran (CP) Kurikulum Merdeka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
